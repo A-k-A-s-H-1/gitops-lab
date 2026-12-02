@@ -9,13 +9,13 @@ on:
       - "apps/ci-demo/src/**"
       - ".github/workflows/ci-cd.yaml"
 
-permissions:
-  contents: write
-  packages: write
-
 jobs:
   build:
     runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+      packages: write
 
     steps:
       - name: Checkout source
